@@ -1,1 +1,1 @@
-This is for view the all results
+This is for viewing the all results related to git activity.
