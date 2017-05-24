@@ -1,3 +1,3 @@
 Welcome to the learning wiki!
 
-This is only for learning purpose
+This is not only for learning purpose. 
